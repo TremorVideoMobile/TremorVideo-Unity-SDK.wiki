@@ -1,3 +1,5 @@
+## Version 1.1.3 (November, 2017)
+- Unity SDK is updated with latest release of iOS and Android SDK 3.15.0
 ## Version 1.1.1 (April, 2017)
 - Unity SDK is updated with latest release of iOS and Android SDK 3.14.0
 
